@@ -18,7 +18,7 @@ Make sure you have Python 3.8+ installed. You will need the following libraries:
 - `ultralytics`
 
 ## Installation
-
+pip install PyQt6 opencv-python ultralytics
 1. **Clone the repository:**
    ```bash
    git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
