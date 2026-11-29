@@ -1,4 +1,4 @@
-# YOLOv8 Object Detection Desktop App
+# VideoObjectDetectionNew
 
 A lightweight desktop GUI application built with **PyQt6**, **OpenCV**, and **Ultralytics YOLOv8** for real-time object detection across images, video files, and live webcam feeds.
 
@@ -21,5 +21,5 @@ Make sure you have Python 3.8+ installed. You will need the following libraries:
 pip install PyQt6 opencv-python ultralytics
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
-   cd your-repo-name
+   git clone [https://github.com/41141D/VideoObjectDetectionNew.git](https://github.com/41141D/VideoObjectDetectionNew.git)
+   cd VideoObjectDetectionNew
